@@ -1,4 +1,0 @@
-git checkout 689e7b929392d673d8d653721b7afd0008233893 -- chapter5/mus/Flowerman_Arrangement.ogg
-git add chapter5/mus/Flowerman_Arrangement.ogg
-git commit -m "Restore Flowerman arrangement audio"
-git push origin main
