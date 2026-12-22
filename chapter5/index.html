@@ -14,7 +14,9 @@
           : input instanceof URL
             ? input.href
             : input;
-        return typeof url === "string" && url.toLowerCase().includes("flowerman_arrangement.ogg")
+        const normalizedUrl = typeof url === "string" ? url.toLowerCase() : "";
+        return normalizedUrl.includes("flowerman_arrangement.ogg")
+          || normalizedUrl.includes("rakuichi_buster_wip.ogg")
           ? "https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@547c218b3255ce2d9dcdf4ea9af241192883056c/chapter5/mus/Flowerman_Arrangement.ogg"
           : null;
       }
