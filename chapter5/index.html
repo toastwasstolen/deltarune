@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-    <base href="https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@flowerman-audio/chapter5/">
+    <base href="https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@0335049ca615dc10086b0df21403041a9b7ef0c8/chapter5/">
     <script>
       // better debugging for me
       const ogalert = window.alert;
       window.alert = function(message) {
-        ogalert(document.querySelector('base')?.href.split("https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@flowerman-audio/")[1]+"\n"+message)
+        ogalert(document.querySelector('base')?.href.split("https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@0335049ca615dc10086b0df21403041a9b7ef0c8/")[1]+"\n"+message)
       };
       function getFlowermanTrackUrl(input) {
         const url = input instanceof Request
