@@ -532,8 +532,18 @@
       frame.style.display = 'block';
       applyConfig();
       
-      const chapterPath = `${REPO_BASE}chapter${chapter}/`;
+      const chapterPath = chapter === 5
+        ? new URL("chapter5/", window.location.href).href
+        : `${REPO_BASE}chapter${chapter}/`;
       
+      if (chapter === 5) {
+        frame.onload = () => {
+          document.getElementById('loader-screen').style.display = 'none';
+        };
+        frame.src = `${chapterPath}index.html`;
+        return;
+      }
+
       fetch(`${chapterPath}index.html`).then(res => {
         if (!res.ok) {
           throw new Error(`Failed to load ${chapterPath}index.html`);
