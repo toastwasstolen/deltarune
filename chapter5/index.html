@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
-    <base href="https://cdn.jsdelivr.net/gh/ByAlvaro19/deltarune/chapter5/">
+    <base href="https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@flowerman-audio/chapter5/">
     <script>
       // better debugging for me
       const ogalert = window.alert;
       window.alert = function(message) {
-        ogalert(document.querySelector('base')?.href.split("https://cdn.jsdelivr.net/gh/ByAlvaro19/deltarune/")[1]+"\n"+message)
+        ogalert(document.querySelector('base')?.href.split("https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@flowerman-audio/")[1]+"\n"+message)
       };
       function getFlowermanTrackUrl(input) {
         const url = input instanceof Request
@@ -16,8 +16,7 @@
             : input;
         const normalizedUrl = typeof url === "string" ? url.toLowerCase() : "";
         return normalizedUrl.includes("flowerman_arrangement.ogg")
-          || normalizedUrl.includes("rakuichi_buster_wip.ogg")
-          ? "https://cdn.jsdelivr.net/gh/toastwasstolen/deltarune@547c218b3255ce2d9dcdf4ea9af241192883056c/chapter5/mus/Flowerman_Arrangement.ogg"
+          ? new URL("mus/Flowerman_Arrangement.ogg", document.baseURI).href
           : null;
       }
     </script>
